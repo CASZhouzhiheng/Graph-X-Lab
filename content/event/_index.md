@@ -7,7 +7,7 @@ sections:
     content:
       title: Events
       text: |
-        {{< figure src="images/events/team-photo.webp" alt="Graph-X Lab team group photo" width="480" class="events-team-photo" >}}
+        {{< figure src="https://caszhouzhiheng.github.io/Graph-X-Lab/images/events/team-photo.webp" alt="Graph-X Lab team group photo" width="480" class="events-team-photo" >}}
     design:
       columns: '1'
 ---
