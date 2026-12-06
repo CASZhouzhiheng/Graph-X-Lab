@@ -7,7 +7,7 @@ authors:
   - Zicheng Ye
 superuser: false
 role: Assistant Professor<br>Institute of Applied Mathematics, Academy of Mathematics and Systems Science
-bio: Assistant Professor at the Institute of Applied Mathematics, Academy of Mathematics and Systems Science.
+bio: Assistant Professor at the Institute of Applied Mathematics, Academy of Mathematics and Systems Science, Chinese Academy of Sciences. His research focuses on graph theory and coding theory.
 education:
   courses:
     - course: PhD in Operations Research and Control Theory
@@ -30,4 +30,4 @@ user_groups:
   - Collaborating Members
 ---
 
-Zicheng Ye is an Assistant Professor at the Institute of Applied Mathematics, Academy of Mathematics and Systems Science.
+Zicheng Ye is an Assistant Professor at the Institute of Applied Mathematics, Academy of Mathematics and Systems Science, Chinese Academy of Sciences. His research focuses on graph theory and coding theory. He received his bachelor's degree from the University of Chinese Academy of Sciences in 2018 and his PhD from the Academy of Mathematics and Systems Science, Chinese Academy of Sciences, in 2023. From 2023 to 2025, he conducted postdoctoral research at the Wireless Technology Laboratory of Huawei's 2012 Laboratories. He has published several papers in leading journals and conferences, including *IEEE Transactions on Information Theory*, *IEEE Transactions on Communications*, and the *IEEE International Symposium on Information Theory (ISIT)*.
