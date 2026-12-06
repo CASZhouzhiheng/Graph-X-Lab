@@ -1,0 +1,10 @@
+{{- $file := .Get "file" -}}
+{{- $title := .Get "title" -}}
+{{- $date := .Get "date" -}}
+<section class="lab-event-entry" style="max-width:800px;margin:2.5rem auto;text-align:center;">
+  <h2 style="margin-bottom:.4rem;">{{ $title }}</h2>
+  <p style="margin-bottom:1rem;">{{ $date }}</p>
+  {{- if fileExists (printf "static/images/events/%s" $file) }}
+  <img src="{{ printf "images/events/%s" $file | relURL }}" alt="{{ $title }} — {{ $date }}" width="800" loading="lazy" style="display:block;width:800px;max-width:100%;height:auto;margin:0 auto;">
+  {{- end }}
+</section>
