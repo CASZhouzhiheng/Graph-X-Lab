@@ -1,6 +1,6 @@
 ---
 title: Qi Wang
-weight: 2
+weight: 3
 first_name: Qi
 last_name: Wang
 authors:
