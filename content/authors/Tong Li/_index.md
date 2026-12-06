@@ -22,6 +22,9 @@ professional_experience: |
   - **July 2019–May 2022:** Postdoctoral Researcher, National Center for Mathematics and Interdisciplinary Sciences, Academy of Mathematics and Systems Science, Chinese Academy of Sciences.
   - **Sept. 2017–Sept. 2018:** Visiting Scholar, Department of Mathematics and Computer Science, Emory University.
 
+research_projects: |
+  - **Jan. 2024–Dec. 2026:** Research on the Existence of Rainbow Subgraphs (NSFC Young Scientists Fund, Category C; Principal Investigator).
+
 email: litong@amss.ac.cn
 social:
   - icon: envelope
