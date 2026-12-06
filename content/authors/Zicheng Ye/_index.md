@@ -21,6 +21,11 @@ professional_experience: |
   - **Aug. 2025–Present:** Assistant Professor, Institute of Applied Mathematics, Academy of Mathematics and Systems Science, Chinese Academy of Sciences.
   - **July 2023–July 2025:** Postdoctoral Researcher, Hangzhou Huawei Enterprise Communications Technology Co., Ltd.
 
+email: yezicheng@amss.ac.cn
+social:
+  - icon: envelope
+    icon_pack: fas
+    link: mailto:yezicheng@amss.ac.cn
 user_groups:
   - Collaborating Members
 ---

@@ -22,6 +22,11 @@ professional_experience: |
   - **July 2019–May 2022:** Postdoctoral Researcher, National Center for Mathematics and Interdisciplinary Sciences, Academy of Mathematics and Systems Science, Chinese Academy of Sciences.
   - **Sept. 2017–Sept. 2018:** Visiting Scholar, Department of Mathematics and Computer Science, Emory University.
 
+email: litong@amss.ac.cn
+social:
+  - icon: envelope
+    icon_pack: fas
+    link: mailto:litong@amss.ac.cn
 user_groups:
   - Collaborating Members
 ---
