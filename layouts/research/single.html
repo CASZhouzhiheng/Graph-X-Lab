@@ -1,0 +1,11 @@
+{{ define "main" }}
+<div class="research-overview research-detail">
+  <nav class="research-back" aria-label="Research navigation"><a href="{{ "research/" | relURL }}">← All research directions</a></nav>
+  <header class="research-detail-header">
+    {{ with .Params.research_mark }}<img class="research-symbol" src="{{ printf "images/research/graph-%s.webp" . | relURL }}" width="144" height="144" alt="">{{ end }}
+    <h1 class="research-wordmark">Graph-<span>{{ upper .Params.research_mark }}</span></h1>
+    <p>{{ .Params.research_subtitle }}</p>
+  </header>
+  <div class="research-detail-content article-style">{{ .Content }}</div>
+</div>
+{{ end }}

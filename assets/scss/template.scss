@@ -199,3 +199,36 @@ html.publication-index-page {
   padding-left: 0;
   list-style: none;
 }
+
+// Graph-X research portal.
+.research-overview {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 4rem;
+  text-align: center;
+  .research-page-title { margin: 0 0 1.8rem; font-size: 2rem; font-weight: 500; }
+  .research-umbrella { display: flex; flex-direction: column; align-items: center; margin: 0 auto 2.2rem; }
+  .research-x-symbol { width: 280px; max-width: 100%; height: auto; display: block; }
+  .research-x-wordmark { width: 210px; height: auto; max-width: 100%; display: block; margin: -.15rem auto -.3rem; }
+  .research-motto { margin: 0; font-size: .76rem; letter-spacing: .14em; text-transform: uppercase; color: #66636b; }
+  .research-directions { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.75rem; max-width: 770px; margin: 0 auto; }
+  .research-direction { display: flex; flex-direction: column; align-items: center; min-width: 0; border: 1px solid #e3dfe6; border-radius: 6px; padding: 1.8rem 1rem 1.4rem; color: inherit; text-decoration: none; transition: border-color .18s, box-shadow .18s, transform .18s; }
+  .research-direction:hover, .research-direction:focus-visible { border-color: #aa78ba; box-shadow: 0 8px 24px rgba(80,48,95,.08); transform: translateY(-2px); text-decoration: none; }
+  .research-direction:focus-visible { outline: 2px solid #aa78ba; outline-offset: 4px; }
+  .research-symbol { width: 144px; height: 144px; object-fit: contain; display: block; margin: 0 auto .65rem; }
+  .research-wordmark { font-family: Georgia, "Times New Roman", serif; font-weight: 400; letter-spacing: -.035em; line-height: 1.15; color: #291e26; font-size: 2.65rem; margin: .15rem 0 .4rem; }
+  .research-wordmark span { color: #aa76b9; }
+  .research-direction p, .research-detail-header p { margin: .1rem 0 .6rem; font-size: .9rem; color: #66636b; }
+  .research-explore { color: #80588f; font-size: .76rem; margin-top: auto; padding-top: .5rem; }
+  .research-back { text-align: left; font-size: .85rem; margin-bottom: 1.4rem; }
+  .research-detail-header { margin: 0 auto 2rem; }
+  .research-detail-content { max-width: 780px; margin: 0 auto; text-align: left; }
+}
+.dark .research-overview {
+  .research-wordmark { color: #eee9ef; }
+  .research-motto, .research-direction p, .research-detail-header p { color: #c6bdca; }
+  .research-direction { border-color: #504553; }
+  .research-explore { color: #d0a0df; }
+}
+@media (max-width: 560px) { .research-overview { padding: 1.5rem 1rem 3rem; .research-directions { grid-template-columns: 1fr; gap: 1rem; } .research-wordmark { font-size: 2.3rem; } } }
+@media (prefers-reduced-motion: reduce) { .research-overview .research-direction { transition: none; } }

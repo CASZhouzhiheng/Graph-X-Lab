@@ -1,0 +1,24 @@
+{{ define "main" }}
+<div class="research-overview">
+  <h1 class="research-page-title">{{ .Title }}</h1>
+  <section class="research-umbrella" aria-label="Graph-X research vision">
+    <img class="research-x-symbol" src="{{ "images/research/graph-x.webp" | relURL }}" alt="Globe with a graph network and a mountain explorer" width="280" height="146">
+    <img class="research-x-wordmark" src="{{ "images/graph-x-logo.png?v=20261206" | relURL }}" alt="Graph-X" width="348" height="150">
+    <p class="research-motto">Explore the unknown world with graph &amp; AI</p>
+  </section>
+  <section class="research-directions" aria-label="Research directions">
+    <a class="research-direction" href="{{ "research/graph-t/" | relURL }}">
+      <img class="research-symbol" src="{{ "images/research/graph-t.webp" | relURL }}" width="144" height="144" alt="">
+      <h2 class="research-wordmark">Graph-<span>T</span></h2>
+      <p>Graph Theory</p>
+      <span class="research-explore">Explore research <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="research-direction" href="{{ "research/graph-m/" | relURL }}">
+      <img class="research-symbol" src="{{ "images/research/graph-m.webp" | relURL }}" width="144" height="144" alt="">
+      <h2 class="research-wordmark">Graph-<span>M</span></h2>
+      <p>Graph Theory in Medicine</p>
+      <span class="research-explore">Explore research <span aria-hidden="true">→</span></span>
+    </a>
+  </section>
+</div>
+{{ end }}
