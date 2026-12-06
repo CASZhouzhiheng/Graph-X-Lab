@@ -7,7 +7,7 @@ authors:
   - Tong Li
 superuser: false
 role: Assistant Professor<br>Institute of Applied Mathematics, Academy of Mathematics and Systems Science
-bio: Assistant Professor at the Institute of Applied Mathematics, Academy of Mathematics and Systems Science.
+bio: Assistant Professor at the Institute of Applied Mathematics, Academy of Mathematics and Systems Science, Chinese Academy of Sciences. Her research focuses on extremal combinatorics, graph coloring and labeling, and random graph processes.
 education:
   courses:
     - course: PhD
@@ -31,4 +31,4 @@ user_groups:
   - Collaborating Members
 ---
 
-Tong Li is an Assistant Professor at the Institute of Applied Mathematics, Academy of Mathematics and Systems Science.
+Tong Li is an Assistant Professor at the Institute of Applied Mathematics, Academy of Mathematics and Systems Science, Chinese Academy of Sciences. She received her PhD from Shandong University and subsequently conducted postdoctoral research at the National Center for Mathematics and Interdisciplinary Sciences, Chinese Academy of Sciences. Her research focuses on extremal combinatorics, graph coloring and labeling, and random graph processes. She has published several papers in journals including the *Journal of Graph Theory* (JGT), the *European Journal of Combinatorics* (EJC), and the *Journal of Combinatorial Optimization* (JOCO). She serves as the principal investigator of a Young Scientists Fund project supported by the National Natural Science Foundation of China (NSFC) and participates in an NSFC Key Program project and a project under the National Key Research and Development Program of China.
