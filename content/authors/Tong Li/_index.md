@@ -18,7 +18,7 @@ education:
       year: "Sept. 2010–June 2014"
 
 professional_experience: |
-  - **May 2022–Present:** Assistant Research Professor, Institute of Applied Mathematics, Academy of Mathematics and Systems Science, Chinese Academy of Sciences.
+  - **May 2022–Present:** Assistant Professor, Institute of Applied Mathematics, Academy of Mathematics and Systems Science, Chinese Academy of Sciences.
   - **July 2019–May 2022:** Postdoctoral Researcher, National Center for Mathematics and Interdisciplinary Sciences, Academy of Mathematics and Systems Science, Chinese Academy of Sciences.
   - **Sept. 2017–Sept. 2018:** Visiting Scholar, Department of Mathematics and Computer Science, Emory University.
 
