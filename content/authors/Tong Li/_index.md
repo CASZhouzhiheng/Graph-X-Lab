@@ -1,6 +1,6 @@
 ---
 title: Tong Li
-weight: 1.5
+weight: 2
 first_name: Tong
 last_name: Li
 authors:
