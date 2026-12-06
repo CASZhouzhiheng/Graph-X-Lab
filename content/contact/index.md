@@ -5,8 +5,9 @@ type: landing
 sections:
   - block: markdown
     content:
-      title: Contact
-      text: ""
+      title:
+      text: |
+        {{< lab-contact >}}
     design:
       columns: '1'
 ---

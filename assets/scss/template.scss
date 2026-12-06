@@ -244,3 +244,28 @@ html.publication-index-page {
 .lab-events-grid .lab-event-entry p { margin: 0 0 1rem; font-size: .9rem; }
 .lab-events-grid .lab-event-entry img { display: block; width: 100%; max-width: 100%; height: auto; object-fit: contain; margin: auto auto 0; }
 @media (max-width: 768px) { .lab-events-grid { grid-template-columns: 1fr; gap: 2rem; } }
+
+// Graph-X Lab contact and recruitment page.
+.gx-contact { max-width: 1140px; margin: 0 auto 2rem; text-align: left; font-size: .95rem; line-height: 1.85; }
+.gx-contact-hero { background: linear-gradient(115deg,#4d2465 0%,#76408e 60%,#a15ab0 100%); color: #fff; border-radius: 20px; padding: clamp(1.8rem,4vw,3.3rem); margin-bottom: 1.5rem; box-shadow: 0 8px 24px rgba(80,40,99,.14); }
+.gx-contact-hero .gx-contact-kicker { font-size: .72rem; font-weight: 700; letter-spacing: .18em; color: #e8d5ef; margin: 0 0 .65rem; }
+.gx-contact-hero h1 { color: #fff; font-size: clamp(1.8rem,4vw,2.8rem); line-height: 1.2; font-weight: 700; text-align: left; margin: 0 0 1rem; }
+.gx-contact-hero p:last-child { margin: 0; max-width: 900px; }
+.gx-contact-grid { display: grid; grid-template-columns: minmax(0,1.4fr) minmax(0,1fr); gap: 1.25rem; align-items: stretch; }
+.gx-contact-about,.gx-contact-apply { border-radius: 16px; padding: clamp(1.25rem,3vw,1.9rem); min-width: 0; }
+.gx-contact-about { border: 1px solid #ded8e2; background: #fff; color: #424047; }
+.gx-contact h2 { font-size: 1.25rem; font-weight: 700; line-height: 1.4; margin: 0 0 .9rem; text-align: left; }
+.gx-contact-about h2 { color: #683481; }
+.gx-contact-about h2:not(:first-child) { margin-top: 1.5rem; }
+.gx-contact-about ul { padding-left: 1.15em; margin-bottom: 0; }
+.gx-contact-about li { margin: .5rem 0; }
+.gx-contact-apply { background: linear-gradient(150deg,#723a89,#49245f); color: #fff; box-shadow: 0 5px 18px rgba(65,34,84,.16); }
+.gx-contact-apply h2 { color: #fff; }
+.gx-contact-envelope { display: block; margin: 0 0 1rem; }
+.gx-contact-invite { font-weight: 700; color: #f3d3fa; }
+.gx-contact-email { display: inline-flex; gap: .45rem; align-items: center; color: #fff !important; font-weight: 700; padding: .65rem .85rem; border: 1px solid rgba(255,255,255,.48); border-radius: 10px; background: rgba(255,255,255,.08); text-decoration: none !important; overflow-wrap: anywhere; max-width: 100%; }
+.gx-contact-email:hover,.gx-contact-email:focus-visible { background: rgba(255,255,255,.19); }
+.gx-contact-signature { margin: 1.2rem 0 0; color: #e0cbe8; font-size: .8rem; }
+.dark .gx-contact-about { background: #29242e; border-color: #514359; color: #ece7ef; }
+.dark .gx-contact-about h2 { color: #d8ace7; }
+@media (max-width: 768px) { .gx-contact-grid { grid-template-columns: 1fr; } }
