@@ -232,3 +232,7 @@ html.publication-index-page {
 }
 @media (max-width: 560px) { .research-overview { padding: 1.5rem 1rem 3rem; .research-directions { grid-template-columns: 1fr; gap: 1rem; } .research-wordmark { font-size: 2.3rem; } } }
 @media (prefers-reduced-motion: reduce) { .research-overview .research-direction { transition: none; } }
+
+// Center the Events team photograph without cropping.
+.events-team-photo { margin: 0 auto 2rem; text-align: center; max-width: 100%; }
+.events-team-photo img { display: block; margin: 0 auto; width: 480px; max-width: 100%; height: auto; }

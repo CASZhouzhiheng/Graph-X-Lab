@@ -6,7 +6,8 @@ sections:
   - block: markdown
     content:
       title: Events
-      text: ""
+      text: |
+        {{< figure src="images/events/team-photo.webp" alt="Graph-X Lab team group photo" width="480" class="events-team-photo" >}}
     design:
       columns: '1'
 ---
