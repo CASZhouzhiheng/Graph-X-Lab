@@ -18,7 +18,7 @@ sections:
           - Master’s Students
           - Alumni
           - Collaborating Students
-      sort_by: Params.weight
+      sort_by: Weight
       sort_ascending: true
     design:
       show_interests: false
