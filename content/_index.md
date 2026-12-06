@@ -10,7 +10,7 @@ sections:
       title: |
         Graph-X Lab
       image:
-        filename: graph-x-research-hero.png
+        filename: konigsberg-seven-bridges.webp
       text: |
         <br>
 
