@@ -1,4 +1,11 @@
 <div class="lab-events-grid">
+  {{ if fileExists "static/images/events/fragrant-hills-2026-10-29.webp" }}
+  <section class="lab-event-entry">
+    <h2>Team Building at Fragrant Hills</h2>
+    <p>October 29, 2026</p>
+    <img src="{{ "images/events/fragrant-hills-2026-10-29.webp" | relURL }}" alt="Team Building at Fragrant Hills — October 29, 2026" loading="lazy" decoding="async">
+  </section>
+  {{ end }}
   <section class="lab-event-entry">
     <h2>Teachers' Day</h2>
     <p>September 10, 2026</p>
